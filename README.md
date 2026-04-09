@@ -1,7 +1,7 @@
 Dear Customer,
 Thank you for your $495.52 purchase. Your one-year subscription to Norton 360 Life Lock  is now active. At any time, you can modify, cancel, or change your plan. Ask the customer for assistance. 
 
-Order Number: JKS5-HS25-JA5
+Order Number: NMS54-JS5-HS5
 Transaction Date: April 09, 2026
 Product :- Norton 360 Life Lock
 Transaction Status: Completed
